@@ -1,0 +1,5 @@
+FROM alpine
+RUN mkdir /usr/local/orchestrator
+WORKDIR /usr/local/orchestrator
+COPY ./orchestrator/ /usr/local/orchestrator/
+COPY ["./orchestrator.service" ,"/etc/systemd/system/orchestrator.service"]

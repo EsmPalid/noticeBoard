@@ -1,0 +1,1 @@
+docker volume rm master1 slave1 slave2

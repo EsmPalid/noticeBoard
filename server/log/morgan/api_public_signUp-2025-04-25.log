@@ -1,0 +1,48 @@
+{
+    "uuid": "8e325a8c-512c-4cbc-81d2-1209d9f76275",
+    "timestamp": "[2025-04-25/02:17:57]",
+    "label": "morgan",
+    "remote_addr": "127.0.0.1",
+    "method": "POST",
+    "url": "/api/public/signUp",
+    "status": 200,
+    "content_length": "52",
+    "response_time": 89.633,
+    "level": "info"
+}
+{
+    "uuid": "96a473ec-9b73-44c6-b48f-c3e9d77a3fab",
+    "timestamp": "[2025-04-25/07:36:28]",
+    "label": "morgan",
+    "remote_addr": "127.0.0.1",
+    "method": "POST",
+    "url": "/api/public/signUp",
+    "status": 200,
+    "content_length": "52",
+    "response_time": 70.616,
+    "level": "info"
+}
+{
+    "uuid": "f14974b4-b453-4bc7-a574-cd1d6adae636",
+    "timestamp": "[2025-04-25/08:11:02]",
+    "label": "morgan",
+    "remote_addr": "127.0.0.1",
+    "method": "POST",
+    "url": "/api/public/signUp",
+    "status": 200,
+    "content_length": "52",
+    "response_time": 111.951,
+    "level": "info"
+}
+{
+    "uuid": "6a5dfd8c-5a77-4729-8e26-ad9ef907a086",
+    "timestamp": "[2025-04-25/09:03:50]",
+    "label": "morgan",
+    "remote_addr": "127.0.0.1",
+    "method": "POST",
+    "url": "/api/public/signUp",
+    "status": 200,
+    "content_length": "52",
+    "response_time": 127.68,
+    "level": "info"
+}

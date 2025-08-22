@@ -1,0 +1,111 @@
+{
+    "uuid": "0ecf18b4-dd3a-4d40-8160-9356c1ba0e03",
+    "label": "error",
+    "level": "error",
+    "name": "Error",
+    "timestamp": "2025-04-28 18:40:48",
+    "message": ""
+}
+{
+    "uuid": "472b8a0a-d4ca-4da5-b848-068ad558008b",
+    "label": "error",
+    "level": "error",
+    "timestamp": "2025-04-28 18:41:07"
+}
+{
+    "uuid": "03eab14a-ae66-43ff-93d4-859ffcc3aeaa",
+    "label": "error",
+    "level": "error",
+    "timestamp": "2025-04-28 18:41:29"
+}
+{
+    "uuid": "8de876f8-2054-4d5b-939b-17513f991ca2",
+    "label": "error",
+    "level": "error",
+    "timestamp": "2025-04-28 18:42:01"
+}
+{
+    "uuid": "bcbb80e0-b0bc-4511-a55b-9db893126aee",
+    "label": "error",
+    "level": "error",
+    "timestamp": "2025-04-28 18:42:42"
+}
+{
+    "uuid": "552c54d6-053b-4990-8a4c-39c048209342",
+    "label": "error",
+    "level": "error",
+    "timestamp": "2025-04-28 18:43:09"
+}
+{
+    "uuid": "b86be493-ddad-4d2f-8930-b938f1398978",
+    "timestamp": "2025-04-29 20:51:16",
+    "label": "error",
+    "level": "error"
+}
+{
+    "uuid": "5d3508a4-7bc8-41a1-9c8a-284519e11422",
+    "timestamp": "2025-04-29 20:53:35",
+    "label": "error",
+    "level": "error"
+}
+{
+    "uuid": "fed94d6d-d6fe-4bdd-8bcc-dd10e00fb9be",
+    "timestamp": "2025-04-29 20:54:05",
+    "label": "error",
+    "level": "error"
+}
+{
+    "timestamp": "2025-04-29 20:57:22",
+    "label": "error",
+    "level": "error",
+    "stack": "Error\n    at UserCertification.updateRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/models/userCertificationModel.js:53:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async createRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/services/tokenService.js:38:13)\n    at async userAuthentication (file:///home/esm/nodejs_Project/notice_board/server/services/userService.js:30:34)\n    at async logInProcess (file:///home/esm/nodejs_Project/notice_board/server/controllers/logInController.js:12:28)"
+}
+{
+    "timestamp": "2025-04-29 20:57:52",
+    "label": "errorLog",
+    "level": "error",
+    "stack": "Error\n    at UserCertification.updateRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/models/userCertificationModel.js:53:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async createRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/services/tokenService.js:38:13)\n    at async userAuthentication (file:///home/esm/nodejs_Project/notice_board/server/services/userService.js:30:34)\n    at async logInProcess (file:///home/esm/nodejs_Project/notice_board/server/controllers/logInController.js:12:28)"
+}
+{
+    "timestamp": "2025-04-29 20:58:22",
+    "label": "Uncaught Error",
+    "level": "error",
+    "stack": "Error\n    at UserCertification.updateRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/models/userCertificationModel.js:53:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async createRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/services/tokenService.js:38:13)\n    at async userAuthentication (file:///home/esm/nodejs_Project/notice_board/server/services/userService.js:30:34)\n    at async logInProcess (file:///home/esm/nodejs_Project/notice_board/server/controllers/logInController.js:12:28)"
+}
+{
+    "timestamp": "2025-04-29 20:58:31",
+    "label": "uncaughtError",
+    "level": "error",
+    "stack": "Error\n    at UserCertification.updateRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/models/userCertificationModel.js:53:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async createRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/services/tokenService.js:38:13)\n    at async userAuthentication (file:///home/esm/nodejs_Project/notice_board/server/services/userService.js:30:34)\n    at async logInProcess (file:///home/esm/nodejs_Project/notice_board/server/controllers/logInController.js:12:28)"
+}
+{
+    "timestamp": "2025-04-29 20:59:50",
+    "label": "uncaughtError",
+    "level": "error",
+    "stack": "Error\n    at UserCertification.updateRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/models/userCertificationModel.js:53:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async createRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/services/tokenService.js:38:13)\n    at async userAuthentication (file:///home/esm/nodejs_Project/notice_board/server/services/userService.js:30:34)\n    at async logInProcess (file:///home/esm/nodejs_Project/notice_board/server/controllers/logInController.js:12:28)",
+    "name": "Error"
+}
+{
+    "timestamp": "2025-04-29 21:24:17",
+    "label": "uncaughtError",
+    "level": "error"
+}
+{
+    "timestamp": "2025-04-29 21:25:36",
+    "label": "uncaughtError",
+    "level": "error"
+}
+{
+    "uuid": "458b5090-f8ac-4aaa-bf12-6f9738a53077",
+    "timestamp": "2025-04-29 21:27:05",
+    "label": "uncaughtError",
+    "level": "error",
+    "stack": "Error\n    at UserCertification.updateRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/models/userCertificationModel.js:53:33)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async createRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/services/tokenService.js:38:13)\n    at async userAuthentication (file:///home/esm/nodejs_Project/notice_board/server/services/userService.js:30:34)\n    at async logInProcess (file:///home/esm/nodejs_Project/notice_board/server/controllers/logInController.js:12:28)"
+}
+{
+    "uuid": "7722872f-9b60-4d7d-9767-4f190ffc46a3",
+    "timestamp": "2025-04-29 21:27:56",
+    "label": "uncaughtError",
+    "level": "error",
+    "stack": "Error: Table 'noticeBoard.user_certificatio' doesn't exist\n    at PromisePool.execute (/home/esm/nodejs_Project/notice_board/server/node_modules/mysql2/lib/promise/pool.js:54:22)\n    at UserCertification.updateRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/models/userCertificationModel.js:49:24)\n    at createRefreshToken (file:///home/esm/nodejs_Project/notice_board/server/services/tokenService.js:38:37)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async userAuthentication (file:///home/esm/nodejs_Project/notice_board/server/services/userService.js:30:34)\n    at async logInProcess (file:///home/esm/nodejs_Project/notice_board/server/controllers/logInController.js:12:28)"
+}

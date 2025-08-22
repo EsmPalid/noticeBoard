@@ -1,0 +1,13 @@
+{
+    "label": "error",
+    "level": "error",
+    "name": "BadRequestError",
+    "statusCode": 400,
+    "timestamp": "2025-04-05 10:20:33",
+    "message": "Bad Request",
+    "cause": {
+        "name": "TypeError",
+        "message": "",
+        "stack": "TypeError\n    at file:///home/esm/nodejs_Project/notice_board/server/utils/logHandler/loggingHandler.js:69:47\n    at ModuleJob.run (node:internal/modules/esm/module_job:271:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:578:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:116:5)"
+    }
+}

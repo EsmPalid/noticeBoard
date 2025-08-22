@@ -1,0 +1,167 @@
+name: testDocker
+services:
+
+# Node 서버
+  node:
+    image: "node:22"
+    container_name: node_server
+    user: "node"
+    working_dir: /home/node/app
+    environment:
+      - NODE_ENV=production 
+      - SECRET_KEY=VWx0cmFsaXNr # (아마도) Token 인증 관련 환경변수
+      - serverStatus=dev 
+
+    volumes:
+      - $HOME/nodejs_Project/notice_board/server/:/home/node/app
+      - $HOME/.nvm/versions/node/v22.14.0/lib:/usr/local/lib # 전역 모듈 위치
+
+    networks:
+      node_network:
+
+    ports: # use if it is necessary to expose the container to the host machine
+     - "8080:8080"
+
+    tty: true         # =docker run -t
+    stdin_open: true  # =docker run -i
+
+    command: "node app.js"
+
+    depends_on:
+      - maxScale
+      - db-master1
+      - db-slave1
+      - db-slave2
+
+# 마스터 DB
+  db-master1:
+    image: mariadb:latest
+    container_name: db-master1
+    environment:
+        MYSQL_ROOT_PASSWORD: 1234
+        MYSQL_USER: root
+
+    volumes:
+      - ./db_dir/master1/config-files:/etc/mysql/conf.d:z
+      - ./db_dir/master1/init:/docker-entrypoint-initdb.d:z
+      - master1:/var/lib/mysql
+
+    working_dir: /var/lib/mysql
+
+    networks:
+      node_network:
+
+    expose:
+      - "3306"
+
+
+
+
+# Replica DB1
+  db-slave1:
+    image: mariadb:latest
+    container_name: db-slave1
+    environment:
+        MYSQL_ROOT_PASSWORD: 1234
+        MYSQL_USER: root
+    
+    volumes:
+      - ./db_dir/slave1/config-files:/etc/mysql/conf.d:z
+      - ./db_dir/slave1/init:/docker-entrypoint-initdb.d:z
+      - slave1:/var/lib/mysql
+    
+    working_dir: /var/lib/mysql
+
+    networks:
+      node_network:
+
+    expose:
+      - "3306"
+    depends_on:
+      - db-master1
+
+# Replica DB2
+  db-slave2:
+    image: mariadb:latest
+    container_name: db-slave2
+    environment:
+        MYSQL_ROOT_PASSWORD: 1234
+        MYSQL_USER: root
+    
+    volumes:
+      - ./db_dir/slave2/config-files:/etc/mysql/conf.d:z
+      - ./db_dir/slave2/init:/docker-entrypoint-initdb.d:z
+      - slave2:/var/lib/mysql
+
+    working_dir: /var/lib/mysql
+
+    networks:
+      node_network:
+
+    expose:
+      - "3306"
+    depends_on:
+      - db-master1
+
+# DB 오케스트레이터
+#  orchestrator:
+#    image: new_orc1
+#    container_name: db-orchestrator
+#    ports:
+#      - "3001:3001"
+#    expose:
+#      - "3306"
+#
+#    networks:
+#      node_network:
+#        ipv4_address: 198.162.0.3
+#
+#    volumes:
+#      - orchstrator_backend:/var/lib/mysql
+#      - /etc/orchestrator.conf.json:/etc/orchestrator.conf.json
+#
+#    working_dir: /usr/local/orchestrator/
+#
+
+# MaxScale 서버
+  maxScale:
+    image: mariadb/maxscale:latest
+    container_name: maxScale
+    ports:
+      - "8989:8989"
+    volumes:
+      - ./maxScale_dir/maxscale.cnf:/etc/maxscale.cnf
+      - maxscale:/var/lib/maxscale
+
+    depends_on:
+      - db-master1
+      - db-slave1
+      - db-slave2
+
+    networks:
+      node_network:
+
+# -------- service section End ----------------
+
+networks:
+  node_network:
+    ipam:
+      driver: default
+      config:
+        - subnet: 198.162.0.0/24
+          gateway: 198.162.0.1
+    # external: true
+    name: ${USER}
+
+
+volumes:
+  master1:
+    name: master1
+  slave1:
+    name: slave1
+  slave2:
+    name: slave2
+  maxscale:
+    name: maxscale
+  # orchstrator_backend:
+  #   name: orchstrator_backend

@@ -1,0 +1,12 @@
+{
+    "uuid": "617d5222-e5f1-442a-9bed-1662dbeb083b",
+    "timestamp": "[2025-04-25/09:03:52]",
+    "label": "morgan",
+    "remote_addr": "127.0.0.1",
+    "method": "POST",
+    "url": "/api/public/logIn",
+    "status": 200,
+    "content_length": "18",
+    "response_time": 71.28,
+    "level": "info"
+}

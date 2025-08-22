@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 3
+    },
+    "auditLog": "log/morgan/.99d8f5aee3b1157074c08afe0dfaaf0abc48e297-audit.json",
+    "files": [
+        {
+            "date": 1745584040849,
+            "name": "log/morgan/-2025-04-25.log",
+            "hash": "5acf3bb773b2a1e2ffbd53b614d397bd131e54308ca63388eaa2793a9d0b6f07"
+        }
+    ],
+    "hashType": "sha256"
+}
