@@ -1,5 +1,5 @@
 # client
-예전에 만들어 놓은 Fron-end 부분
+예전에 만들어 놓은 Front-end 부분
 
 # dockerTest
 docker를 사용해서 MariaDB replication 서버 구축 테스트 부분
